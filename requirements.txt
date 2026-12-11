@@ -1,0 +1,15 @@
+# Tested on CPython 3.12.0; optional CUDA 12.8 wheel installation is described in REPRODUCE.md.
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.8.0
+rdkit==2026.3.3
+torch==2.11.0
+joblib==1.5.3
+matplotlib==3.10.8
+transformers==5.10.2
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface-hub==1.18.0
+threadpoolctl==3.6.0
+pyarrow==17.0.0

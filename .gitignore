@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Keep publication documents, data, model weights, and generated artwork local
+*.docx
+*.doc
+*.pdf
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.svg
+*.csv
+*.csv.gz
+*.parquet
+*.npy
+*.npz
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.safetensors
+paper/
+review/
+review_latest/
+JPA_*/
+
